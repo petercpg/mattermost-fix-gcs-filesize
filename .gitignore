@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Mattermost config (holds the DB password and GCS keys - never commit)
+config.json
+
+# macOS
+.DS_Store
