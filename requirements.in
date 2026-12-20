@@ -1,0 +1,2 @@
+boto3==1.45.5
+psycopg[binary]==3.3.10
